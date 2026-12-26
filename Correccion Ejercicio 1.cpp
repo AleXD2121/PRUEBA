@@ -188,10 +188,10 @@ int main() {
 	string clave="bugtrack2026";
 	int opcion;
 
-	if (!sesion(clave, usuario))
-	{
-		return 0;
-	}
+	//if (!sesion(clave, usuario))
+	//{
+	//	return 0;
+	//}
 	do{
 		menu();
 		cin>>opcion;
